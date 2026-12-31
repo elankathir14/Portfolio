@@ -173,7 +173,6 @@
     padding: 75px 0;
   }
 
-
   .contact-box {
     padding: 55px 18px;
   }
@@ -196,5 +195,63 @@
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+}
+.contact-box h2 {
+  font-weight: 670;
+  line-height: 1.1;
+  letter-spacing: -0.055em;
+}
+.contact-box .address {
+  font-size: clamp(14px, 2vw, 21px);
+  font-weight: 560;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+.contact-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 24px 0 10px;
+}
+.contact-actions .btn {
+  border-radius: 30px;
+  padding: 13px 18px;
+}
+.contact-box [role="status"] {
+  color: var(--color-accent);
+  min-height: 24px;
+  font-size: 14px;
+}
+.contact-links {
+  margin-top: 12px;
+  gap: 20px;
+  font-size: 14px;
+}
+.footer p,
+.footer a {
+  font-size: 13px;
+}
+.footer a {
+  color: var(--color-accent);
+  padding: 12px 0;
+}
+.footer a:hover,
+.contact-box a:not(.btn):hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  body:not(:has(.intro)) .hero h2 {
+    animation: write-role 1s steps(24) 0.2s both;
+  }
+  @keyframes write-role {
+    from {
+      clip-path: inset(0 100% 0 0);
+    }
+    to {
+      clip-path: inset(0);
+    }
   }
 }

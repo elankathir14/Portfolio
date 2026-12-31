@@ -154,9 +154,6 @@
   body:not(:has(.intro)) .hero h1 {
     animation: rise 0.65s both;
   }
-  body:not(:has(.intro)) .hero h2 {
-    animation: rise 0.6s 0.12s both;
-  }
   body:not(:has(.intro)) .topic-track {
     animation: scroll-topics 34s linear infinite;
   }

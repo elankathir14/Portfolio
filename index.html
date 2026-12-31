@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
   <head>
@@ -9,44 +8,70 @@
     <script>
       try {
         const mode = localStorage.getItem("portfolio-theme");
-        if (mode === "dark" || mode === "light") document.documentElement.dataset.theme = mode;
-      } catch { /* System colours still work when storage is unavailable. */ }
+        if (mode === "dark" || mode === "light")
+          document.documentElement.dataset.theme = mode;
+      } catch {
+        /* System colours still work when storage is unavailable. */
+      }
     </script>
-    <title>Elankathir K | AI & Data Science Developer</title>
-
+    <title>Elankathir K | AI &amp; Data Science Student</title>
     <meta
       name="description"
-      content="Official portfolio of Elankathir K, an Artificial Intelligence and Data Science student at VSB Engineering College. Explore his skills, projects, certifications and achievements."
+      content="Explore my AI and software projects, from tracking marine plastic with AquaTrace AI to turning client requests into clear briefs with BriefReady."
     />
-
     <meta name="author" content="Elankathir K" />
-    <meta name="robots" content="index, follow" />
-
-    <link
-      rel="canonical"
-      href="https://elankathir-portfolio.vercel.app/"
+    <meta
+      name="theme-color"
+      content="#030814"
+      media="(prefers-color-scheme: dark)"
     />
-
+    <meta
+      name="theme-color"
+      content="#f8fafc"
+      media="(prefers-color-scheme: light)"
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://elankathir-portfolio.vercel.app/" />
     <meta property="og:type" content="profile" />
-    <meta property="og:title" content="Elankathir K | Portfolio" />
+    <meta
+      property="og:title"
+      content="Elankathir K | AI &amp; Data Science Student"
+    />
     <meta
       property="og:description"
-      content="Explore the professional portfolio, projects, skills and achievements of Elankathir K."
+      content="Explore my AI and software projects, from tracking marine plastic with AquaTrace AI to turning client requests into clear briefs with BriefReady."
     />
     <meta
       property="og:url"
       content="https://elankathir-portfolio.vercel.app/"
     />
-
-    <!-- Twitter / X -->
+    <meta
+      property="og:image"
+      content="https://elankathir-portfolio.vercel.app/portfolio.jpg"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Elankathir K, AI and Data Science student, beside an illustrated ocean wave"
+    />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Elankathir K | Portfolio" />
+    <meta
+      name="twitter:title"
+      content="Elankathir K | AI &amp; Data Science Student"
+    />
     <meta
       name="twitter:description"
-      content="AI and Data Science student showcasing software development projects and skills."
+      content="Explore my AI and software projects, from tracking marine plastic with AquaTrace AI to turning client requests into clear briefs with BriefReady."
     />
-
-    <!-- Google Person Structured Data -->
+    <meta
+      name="twitter:image"
+      content="https://elankathir-portfolio.vercel.app/portfolio.jpg"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Elankathir K and an illustrated ocean wave"
+    />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -59,16 +84,40 @@
           "description": "Artificial Intelligence and Data Science student at VSB Engineering College and software developer.",
           "jobTitle": "AI and Data Science Student",
           "sameAs": [
-            "https://linkedin.com/in/elankathir-k-38bb013b1/",
+            "https://www.linkedin.com/in/elankathir-k-38bb013b1/",
             "https://github.com/elankathir14",
             "https://leetcode.com/u/Elankathir14/"
+          ],
+          "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "VSB Engineering College"
+          },
+          "knowsAbout": [
+            "Computer vision",
+            "Machine learning",
+            "Software development",
+            "Data science"
           ]
-        }
+        },
+        "url": "https://elankathir-portfolio.vercel.app/",
+        "name": "Elankathir K | Portfolio",
+        "inLanguage": "en",
+        "description": "Explore my AI and software projects, from tracking marine plastic with AquaTrace AI to turning client requests into clear briefs with BriefReady."
       }
     </script>
   </head>
-
   <body>
+    <noscript>
+      <h1>Elankathir K</h1>
+      <p>AI and Data Science student at VSB Engineering College, Karur.</p>
+      <p>
+        Explore my AI and software projects, from tracking marine plastic with
+        AquaTrace AI to turning client requests into clear briefs with
+        BriefReady.
+      </p>
+      <a href="https://github.com/elankathir14">Projects on GitHub</a>
+      <a href="mailto:elankathir142008@gmail.com">Email me</a>
+    </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
