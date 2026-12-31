@@ -6,6 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- Basic SEO -->
+    <script>
+      try {
+        const mode = localStorage.getItem("portfolio-theme");
+        if (mode === "dark" || mode === "light") document.documentElement.dataset.theme = mode;
+      } catch { /* System colours still work when storage is unavailable. */ }
+    </script>
     <title>Elankathir K | AI & Data Science Developer</title>
 
     <meta
@@ -21,13 +27,6 @@
       href="https://elankathir-portfolio.vercel.app/"
     />
 
-    <!-- Profile Image -->
-    <meta
-      name="image"
-      content="https://elankathir-portfolio.vercel.app/elankathir-k.webp"
-    />
-
-    <!-- Open Graph -->
     <meta property="og:type" content="profile" />
     <meta property="og:title" content="Elankathir K | Portfolio" />
     <meta
@@ -38,14 +37,6 @@
       property="og:url"
       content="https://elankathir-portfolio.vercel.app/"
     />
-    <meta
-  property="og:image"
-  content="https://elankathir-portfolio.vercel.app/elankathir-k.jpg"
-/>
-    <meta
-      property="og:image:alt"
-      content="Professional portrait of Elankathir K"
-    />
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -53,10 +44,6 @@
     <meta
       name="twitter:description"
       content="AI and Data Science student showcasing software development projects and skills."
-    />
-    <meta
-      name="twitter:image"
-      content="https://elankathir-portfolio.vercel.app/elankathir-k.webp"
     />
 
     <!-- Google Person Structured Data -->
@@ -69,7 +56,6 @@
           "@id": "https://elankathir-portfolio.vercel.app/#person",
           "name": "Elankathir K",
           "url": "https://elankathir-portfolio.vercel.app/",
-          "image": "https://elankathir-portfolio.vercel.app/elankathir-k.webp",
           "description": "Artificial Intelligence and Data Science student at VSB Engineering College and software developer.",
           "jobTitle": "AI and Data Science Student",
           "sameAs": [
@@ -84,6 +70,6 @@
 
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
