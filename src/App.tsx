@@ -1,3 +1,5 @@
+import { Lab } from "./sections/Lab";
+import { useLayoutEffect } from "react";
 import { Hero } from "./sections/Hero";
 import { Stats } from "./sections/Stats";
 import { About } from "./sections/About";
@@ -11,6 +13,12 @@ import { Header } from "./components/Header";
 import "./App.css";
 import "./sections/profile.css";
 export default function App() {
+  // A cold load may resolve the URL fragment before React mounts its target.
+  useLayoutEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (id)
+      document.getElementById(id)?.scrollIntoView({ behavior: "instant" });
+  }, []);
   return (
     <>
       <a className="skip" href="#main">
@@ -25,6 +33,7 @@ export default function App() {
         <Projects />
         <Education />
         <Certifications />
+        <Lab />
         <Contact />
       </main>
       <Footer />

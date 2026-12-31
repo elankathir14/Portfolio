@@ -1,0 +1,83 @@
+export const certificates = [
+  {
+    id: 1,
+    issuer: "Infosys Springboard",
+    title: "Machine Learning Foundation",
+    note: "Foundation certification in machine learning.",
+  },
+  {
+    id: 2,
+    issuer: "Pega & SmartBridge",
+    title: "National Internship Program",
+    note: "60 hours of practical work in automation and low-code development.",
+  },
+  {
+    id: 3,
+    issuer: "Thiranex",
+    title: "Full Stack Development",
+    note: "Internship from 28 November to 27 December 2026.",
+    url: "https://www.thiranex.in/?verifyId=THX-NOV2826-073",
+  },
+  {
+    id: 4,
+    issuer: "Anthropic",
+    title: "AI Fluency",
+    note: "Framework & Foundations course completion.",
+  },
+  {
+    id: 5,
+    issuer: "Google for Education",
+    title: "Gemini Certified Educator",
+    note: "Certification in using Google AI tools for education.",
+  },
+  {
+    id: 6,
+    issuer: "MongoDB",
+    title: "Core Concepts and Architecture",
+    note: "Completed the MongoDB Overview course.",
+  },
+  {
+    id: 7,
+    issuer: "ExcelR",
+    title: "Microsoft Fabric",
+    note: "Participated in 30 hours of live training.",
+  },
+  {
+    id: 8,
+    issuer: "Microsoft Learn",
+    title: "Introduction to generative AI and agents",
+    note: "Completed the introductory module on generative AI and agents.",
+  },
+  {
+    id: 9,
+    issuer: "Microsoft Learn",
+    title: "Introduction to AI concepts",
+    note: "Completed the introductory AI concepts module.",
+  },
+  {
+    id: 10,
+    issuer: "Infosys Springboard",
+    title: "Introduction to Python",
+    note: "Completed the introductory Python programming course.",
+  },
+  {
+    id: 11,
+    issuer: "Adobe & nasscom",
+    title: "Adobe Creativity and Gen AI",
+    note: "Participated in the creativity and generative AI programme.",
+  },
+  {
+    id: 12,
+    issuer: "Cosmicraft Labs",
+    title: "AI Agent Hackathon 2026",
+    note: "Hackathon participation certificate.",
+    url: "https://unstop.com/certificate-preview/1168eadc-cda0-41e3-a814-4e74d3d760c2",
+  },
+  {
+    id: 13,
+    issuer: "Unstop",
+    title: "Python Basics",
+    note: "Completed the Python Basics course.",
+    url: "https://unstop.com/api/course/certificate/e3928218-0d66-4c50-be86-740ec17b56ea/view",
+  },
+];

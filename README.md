@@ -64,3 +64,9 @@ The AquaTrace illustration is a stylized wave, not measured pollution data. Poin
 Edit degree details, timeline entries and skill groups in `src/data/profile.ts`. The stats use the featured project count and count each skill name once across groups. Project references use the stable IDs in `src/data/portfolio.ts`. The About illustration is a conceptual hotspot map.
 
 Run the local checks above after editing content. Profile tests cover project references, keyboard interaction, mobile timeline navigation, and the counters with motion enabled and disabled.
+
+## Phase 6 project showcase
+
+Keep project IDs stable in `src/data/portfolio.ts` because About and Skills link to those anchors. Projects provide a category, stack, case study and GitHub URL. Only add a demo when the public destination has been checked. Label sample or simulated workflows explicitly.
+
+The SVG previews in `src/sections/ProjectPreview.tsx` are custom illustrations. They load locally without contacting the demos. Project tests cover filtering, anchor restoration, keyboard disclosure, motion preferences and link destinations. They do not make requests to third-party hosts.
