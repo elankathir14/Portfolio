@@ -8,11 +8,12 @@ for (const [width, height] of [
   test("sticky navigation at " + width, async ({ page }) => {
     await page.setViewportSize({ width, height });
     await page.goto("/");
+    await page.getByRole("button", { name: "Skip intro" }).click();
     await page.evaluate(() => document.fonts.ready);
     if (width === 320) {
-      const overflow = await page.locator(".hero-visual").evaluate(
-        (element) => element.scrollWidth - element.clientWidth,
-      );
+      const overflow = await page
+        .locator(".hero-visual")
+        .evaluate((element) => element.scrollWidth - element.clientWidth);
       expect(overflow).toBeLessThanOrEqual(1);
     }
     const menu = page.getByRole("button", { name: "Menu" });
@@ -41,6 +42,7 @@ test("system follows OS, overrides survive reload and system can be restored", a
 }) => {
   await page.emulateMedia({ colorScheme: "light" });
   await page.goto("/");
+  await page.getByRole("button", { name: "Skip intro" }).click();
   const theme = page.getByLabel("Colour theme");
   const body = page.locator("body");
   await expect(theme).toHaveValue("system");

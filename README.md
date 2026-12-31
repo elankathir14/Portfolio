@@ -46,3 +46,9 @@ npm run test:e2e
 ```
 
 The build runs TypeScript checks first. Browser tests serve the current build on port 4192. Set `CHROMIUM_PATH` to use an existing Chromium executable.
+
+## Phase 3 intro
+
+The first visit in a tab opens a native dialog. Choose Enter with sound for a spoken greeting and looping ambient track, or Skip intro (Escape) for silence. Music can be paused and resumed on the page. Reloads in the same session and direct section links bypass the intro. Open the root URL in a fresh private window to replay it.
+
+The 3D ribbon uses perspective projection on a 2D canvas. Reduced motion renders a still frame. Audio files in `public/audio` are compressed exports of an original instrumental and synthetic English greeting generated with Sound. Neither file needs an external service at runtime.

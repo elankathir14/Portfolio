@@ -1,3 +1,4 @@
+import { Experience } from "./intro/Experience";
 import { Hero } from "./sections/Hero";
 import { Stats } from "./sections/Stats";
 import { About } from "./sections/About";
@@ -27,6 +28,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <Experience />
     </>
   );
 }
