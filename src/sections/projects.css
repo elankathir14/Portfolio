@@ -1,0 +1,206 @@
+.projects-section .section-heading {
+  margin-bottom: 28px;
+}
+.projects-section h2 {
+  font-weight: 670;
+  letter-spacing: -0.055em;
+}
+.project-filters,
+.project-links,
+.project-card ul {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.project-filters {
+  margin-bottom: 26px;
+}
+.project-filters button {
+  padding: 10px 17px;
+  min-height: 44px;
+  font-size: 14px;
+  border: 1px solid var(--color-line);
+  border-radius: 32px;
+}
+.project-filters button:hover {
+  border-color: var(--color-accent);
+}
+.project-filters button[aria-pressed="true"] {
+  background: var(--color-action);
+  border-color: transparent;
+  color: white;
+}
+.project-filters [role="status"] {
+  margin-left: auto;
+  font-size: 14px;
+  color: var(--color-muted);
+}
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 26px;
+}
+.project-card {
+  border-radius: 20px;
+  background: var(--color-panel);
+  border: 1px solid var(--color-line);
+  overflow: hidden;
+}
+.project-card:target,
+.project-card:hover,
+.project-card:focus-within {
+  border-color: var(--color-accent);
+}
+.project-card:first-child:nth-last-child(odd) {
+  grid-column: 1/-1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.project-preview {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  perspective: 850px;
+}
+.project-preview svg {
+  width: 100%;
+  max-height: 260px;
+  transition: transform 0.3s;
+}
+.project-preview.ocean {
+  background: linear-gradient(135deg, #003658, #075bad 54%, #081950);
+}
+.ocean svg {
+  max-height: none;
+}
+.project-preview.brief {
+  background: linear-gradient(120deg, #c4befc, #766ddb);
+}
+.project-preview.delivery {
+  background: linear-gradient(135deg, #ffc675, #fd7132);
+}
+.project-preview.booking {
+  background: linear-gradient(135deg, #5de1ca, #188c95);
+}
+.project-preview.board {
+  background: linear-gradient(125deg, #4353b6, #9882f9);
+}
+.project-body {
+  padding: clamp(20px, 2.8vw, 34px);
+  min-width: 0;
+}
+.project-body .project-index {
+  font: 600 12px monospace;
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+.project-card h3 {
+  font-size: clamp(24px, 2.4vw, 32px);
+  letter-spacing: -0.045em;
+  font-weight: 670;
+  margin: 10px 0;
+}
+.project-body p {
+  font-size: 15px;
+  color: var(--color-muted);
+  line-height: 1.65;
+}
+.project-card ul {
+  margin: 20px 0;
+}
+.project-card li {
+  font-size: 13px;
+  padding: 6px 10px;
+  background: var(--color-tint);
+  color: var(--color-accent);
+  border-radius: 6px;
+}
+.project-card details {
+  border-block: 1px solid var(--color-line);
+}
+.project-card summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 10px 4px;
+  list-style: none;
+}
+.project-card summary::-webkit-details-marker {
+  display: none;
+}
+.project-card summary span {
+  font-size: 22px;
+  color: var(--color-accent);
+  transition: transform 0.2s;
+}
+.project-card [open] summary span {
+  transform: rotate(45deg);
+}
+.project-card h4 {
+  font-weight: 600;
+  margin: 8px 0;
+}
+.project-card details p {
+  padding-bottom: 20px;
+}
+.project-links {
+  margin-top: 16px;
+  gap: 16px;
+}
+.project-links a {
+  font-weight: 600;
+  color: var(--color-accent);
+  font-size: 14px;
+  padding: 12px 0;
+}
+.project-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.project-card summary:hover {
+  color: var(--color-accent);
+}
+@media (min-width: 801px) and (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .project-card {
+    transition:
+      transform 0.25s,
+      border-color 0.25s;
+  }
+  .project-card:hover:not(:focus-within) {
+    transform: perspective(1200px) rotateX(var(--pitch, 0deg))
+      rotateY(var(--yaw, 0deg));
+  }
+  .project-card:hover svg {
+    transform: translateZ(36px);
+  }
+}
+@media (max-width: 800px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+  .project-card:first-child:nth-last-child(odd) {
+    display: block;
+  }
+  .project-preview.ocean svg {
+    max-height: 260px;
+  }
+}
+@media (max-width: 540px) {
+  .project-filters {
+    gap: 6px;
+  }
+  .project-filters button {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+  .project-filters [role="status"] {
+    width: 100%;
+    margin: 6px 0 0;
+  }
+}
