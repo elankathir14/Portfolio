@@ -1,3 +1,5 @@
+import { Experience } from "../intro/Experience";
+import { Portrait } from "./Portrait";
 import { useRef, useState } from "react";
 import { ThemePicker } from "./ThemePicker";
 const items = [
@@ -33,9 +35,13 @@ export function Header() {
           aria-label="Elankathir home"
           onClick={close}
         >
-          EK<b>.</b>
+          <Portrait />
+          <span className="hidden sm:inline">
+            Elankathir K<b>.</b>
+          </span>
         </a>
-        <div className="lg:order-last lg:ml-auto">
+        <div className="flex items-center gap-2 lg:order-last lg:ml-auto">
+          <Experience />
           <ThemePicker />
         </div>
         <button

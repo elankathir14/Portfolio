@@ -117,10 +117,13 @@ export function Experience() {
           aria-label="Background music"
           aria-pressed={playing}
           className="music-toggle"
+          title={error ? "Retry music" : playing ? "Mute music" : "Play music"}
           onClick={toggle}
         >
-          <span aria-hidden="true">♫</span>{" "}
-          {error ? "Retry music" : playing ? "Sound on" : "Sound off"}
+          <span aria-hidden="true">{error ? "!" : playing ? "♫" : "♪"}</span>{" "}
+          <span className="hidden min-[1200px]:inline">
+            {error ? "Retry music" : playing ? "Sound on" : "Sound off"}
+          </span>
         </button>
       )}
     </>
