@@ -72,7 +72,7 @@ export function Projects() {
         {orderedProjects.map((project, index) => {
           const projectNumber = String(index + 1).padStart(2, "0");
           return (
-            <article className="project-card" key={project.id}>
+            <article className="project-card" id={project.id} key={project.id}>
               <div className="project-top">
                 <span className="project-number">{projectNumber}</span>
                 <span className="project-category">{project.category}</span>

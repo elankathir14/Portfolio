@@ -44,7 +44,6 @@
 }
 
 .section-heading h2 span,
-.about-text h3 span,
 .contact-box h2 span {
   color: var(--color-accent);
 }
@@ -112,39 +111,6 @@
   font-size: 10px;
 }
 
-/* STATS */
-.stats {
-  width: 86%;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  background: var(--color-panel);
-  border: 1px solid var(--color-line);
-  border-radius: 10px;
-  padding: 35px 20px;
-}
-
-.stat {
-  text-align: center;
-  border-right: 1px solid var(--color-line);
-}
-
-.stat:last-child {
-  border: none;
-}
-
-.stat h3 {
-  color: var(--color-accent);
-  font-size: 32px;
-  margin-bottom: 8px;
-}
-
-.stat p {
-  color: var(--color-muted);
-  font-size: 10px;
-  letter-spacing: 1.5px;
-}
-
 /* SECTION HEADINGS */
 .section-heading {
   margin-bottom: 48px;
@@ -159,110 +125,6 @@
   color: var(--color-muted);
   margin-top: 15px;
   font-size: 14px;
-}
-
-/* ABOUT */
-.about-grid {
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 65px;
-}
-
-.about-text h3 {
-  font-size: 27px;
-  margin-bottom: 25px;
-}
-
-.about-text p {
-  color: var(--color-muted);
-  font-size: 14px;
-  line-height: 2;
-  margin-bottom: 17px;
-}
-
-.text-link {
-  display: inline-block;
-  color: var(--color-accent);
-  margin-top: 15px;
-  font-size: 13px;
-}
-
-.about-details {
-  display: grid;
-  gap: 13px;
-}
-
-.detail-card {
-  padding: 22px;
-  background: var(--color-panel);
-  border: 1px solid var(--color-line);
-  border-radius: 8px;
-  transition: 0.3s;
-}
-
-.detail-card:hover {
-  border-color: var(--color-accent);
-  transform: translateX(5px);
-}
-
-.detail-card span {
-  color: var(--color-accent);
-  font-size: 9px;
-  letter-spacing: 2px;
-}
-
-.detail-card h3 {
-  font-size: 17px;
-  margin: 10px 0 5px;
-}
-
-.detail-card p {
-  color: var(--color-muted);
-  font-size: 12px;
-}
-
-/* SKILLS */
-.skills-section {
-  border-top: 1px solid var(--color-line);
-  border-bottom: 1px solid var(--color-line);
-}
-
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 15px;
-}
-
-.skill-card {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 22px;
-  background: var(--color-panel);
-  border: 1px solid var(--color-line);
-  border-radius: 7px;
-  transition: 0.3s;
-}
-
-.skill-card:hover {
-  border-color: var(--color-accent);
-  background: var(--color-tint);
-  transform: translateY(-5px);
-}
-
-.skill-number {
-  color: var(--color-accent);
-  font-size: 12px;
-}
-
-.skill-card h3 {
-  font-size: 15px;
-}
-
-.skill-card p {
-  color: var(--color-muted);
-  font-size: 11px;
-  margin-top: 6px;
 }
 
 /* PROJECTS */
@@ -491,57 +353,6 @@
   font-weight: 400;
 }
 
-/* EDUCATION */
-.education-section {
-  border-top: 1px solid var(--color-line);
-}
-
-.timeline {
-  border-left: 1px solid var(--color-line);
-  margin-left: 8px;
-  padding-left: 35px;
-}
-
-.timeline-item {
-  position: relative;
-  padding-bottom: 42px;
-}
-
-.timeline-dot {
-  width: 13px;
-  height: 13px;
-  position: absolute;
-  left: -42px;
-  top: 4px;
-  background: var(--color-accent);
-  border-radius: 50%;
-  box-shadow: 0 0 15px var(--color-accent);
-}
-
-.timeline-date {
-  color: var(--color-accent);
-  font-size: 11px;
-  letter-spacing: 1.5px;
-  margin-bottom: 12px;
-}
-
-.timeline-item h3 {
-  font-size: 19px;
-  margin-bottom: 7px;
-}
-
-.timeline-item h4 {
-  color: var(--color-muted);
-  font-size: 14px;
-  font-weight: 500;
-  margin-bottom: 10px;
-}
-
-.timeline-item p:last-child {
-  color: var(--color-muted);
-  font-size: 13px;
-}
-
 /* CERTIFICATIONS */
 .cert-grid {
   display: grid;
@@ -663,15 +474,6 @@
 }
 
 @media (max-width: 900px) {
-  .about-grid {
-    grid-template-columns: 1fr;
-    gap: 35px;
-  }
-
-  .skills-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
   .footer {
     flex-wrap: wrap;
   }
@@ -683,21 +485,6 @@
     padding: 75px 0;
   }
 
-  .stats {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px 0;
-    padding: 25px 10px;
-  }
-
-  .stat:nth-child(2) {
-    border-right: none;
-  }
-
-  .stat h3 {
-    font-size: 26px;
-  }
-
-  .skills-grid,
   .projects-grid,
   .cert-grid {
     grid-template-columns: 1fr;

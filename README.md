@@ -58,3 +58,9 @@ The 3D ribbon uses perspective projection on a 2D canvas. Reduced motion renders
 The circular EK mark in the header reserves space for a portrait. To replace it, add a square photo at `public/portrait.webp` and set `portraitUrl` in `src/components/Portrait.tsx` to `"/portrait.webp"`. The initials remain available if the file fails to load.
 
 The AquaTrace illustration is a stylized wave, not measured pollution data. Pointer movement tilts the SVG. The skills strip pauses on hover or by button. With reduced motion enabled, all skills appear as a static list and the hero and section transitions are disabled.
+
+## Phase 5 profile
+
+Edit degree details, timeline entries and skill groups in `src/data/profile.ts`. The stats use the featured project count and count each skill name once across groups. Project references use the stable IDs in `src/data/portfolio.ts`. The About illustration is a conceptual hotspot map.
+
+Run the local checks above after editing content. Profile tests cover project references, keyboard interaction, mobile timeline navigation, and the counters with motion enabled and disabled.

@@ -9,6 +9,7 @@ import { Contact } from "./sections/Contact";
 import { Footer } from "./sections/Footer";
 import { Header } from "./components/Header";
 import "./App.css";
+import "./sections/profile.css";
 export default function App() {
   return (
     <>

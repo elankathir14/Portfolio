@@ -1,38 +1,35 @@
+import { milestones } from "../data/profile";
 export function Education() {
   return (
     <section className="section education-section" id="education">
       <div className="section-heading">
-        <p className="eyebrow">MY ACADEMIC JOURNEY</p>
+        <p className="eyebrow">MY JOURNEY</p>
         <h2>
-          Education & <span>Experience.</span>
+          Education &amp; <span>experience.</span>
         </h2>
       </div>
-
-      <div className="timeline">
-        <div className="timeline-item">
-          <span className="timeline-dot"></span>
-          <p className="timeline-date">2025 – 2029</p>
-          <h3>B.Tech – Artificial Intelligence and Data Science</h3>
-          <h4>VSB Engineering College, Karur</h4>
-          <p>Currently pursuing second year · CGPA: 8.33</p>
-        </div>
-
-        <div className="timeline-item">
-          <span className="timeline-dot"></span>
-          <p className="timeline-date">INTERNSHIP</p>
-          <h3>Pega Internship</h3>
-          <h4>Pega</h4>
-          <p>Practical exposure and professional learning.</p>
-        </div>
-
-        <div className="timeline-item">
-          <span className="timeline-dot"></span>
-          <p className="timeline-date">SCHOOL EDUCATION</p>
-          <h3>Higher Secondary Education</h3>
-          <h4>AKT School, Kallakurichi</h4>
-          <p>HSC: 83% · SSLC: 63.4%</p>
-        </div>
-      </div>
+      <ol className="journey">
+        {milestones.map((item, index) => (
+          <li key={item.title}>
+            <details open={index === 0}>
+              <summary>
+                <span className="milestone">{item.label}</span>
+                <span>
+                  {item.title}
+                  <small>{item.place}</small>
+                </span>
+                <span aria-hidden="true" className="expand">
+                  +
+                </span>
+              </summary>
+              <div className="journey-copy">
+                <p>{item.detail}</p>
+                {item.link && <a href={item.link}>View certifications ↓</a>}
+              </div>
+            </details>
+          </li>
+        ))}
+      </ol>
     </section>
   );
 }

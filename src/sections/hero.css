@@ -171,7 +171,6 @@
     translate: calc(var(--dx, 0) * 14px) calc(var(--dy, 0) * 10px);
   }
   @supports (animation-timeline: view()) {
-    .stats,
     .section-heading {
       animation: rise linear both;
       animation-timeline: view();

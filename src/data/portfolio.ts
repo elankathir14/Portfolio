@@ -1,15 +1,3 @@
-export const skills = [
-  { name: "Java", level: "Programming" },
-  { name: "Python", level: "Programming" },
-  { name: "SQL", level: "Database" },
-  { name: "HTML", level: "Frontend" },
-  { name: "CSS", level: "Frontend" },
-  { name: "Git & GitHub", level: "Tools" },
-  { name: "Machine Learning", level: "AI / ML" },
-  { name: "AI Tools", level: "Technology" },
-  { name: "Problem Solving", level: "Core Skill" },
-];
-
 export interface Project {
   id: string;
   displayOrder: number;
