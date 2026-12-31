@@ -1,3 +1,4 @@
+import { Lab } from "./sections/Lab";
 import { useLayoutEffect } from "react";
 import { Hero } from "./sections/Hero";
 import { Stats } from "./sections/Stats";
@@ -32,6 +33,7 @@ export default function App() {
         <Projects />
         <Education />
         <Certifications />
+        <Lab />
         <Contact />
       </main>
       <Footer />

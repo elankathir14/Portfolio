@@ -107,58 +107,6 @@
   letter-spacing: -2px;
 }
 
-/* CERTIFICATIONS */
-.cert-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
-}
-
-.cert-card {
-  position: relative;
-  background: var(--color-panel);
-  border: 1px solid var(--color-line);
-  border-radius: 8px;
-  padding: 25px;
-  transition: 0.3s;
-}
-
-.cert-card:hover {
-  border-color: var(--color-accent);
-  transform: translateY(-5px);
-}
-
-.cert-icon {
-  color: var(--color-accent);
-  font-size: 27px;
-}
-
-.cert-index {
-  position: absolute;
-  top: 28px;
-  right: 25px;
-  color: var(--color-muted);
-  font-size: 12px;
-}
-
-.cert-card h3 {
-  font-size: 17px;
-  margin: 25px 0 7px;
-}
-
-.cert-card h4 {
-  color: var(--color-accent);
-  font-size: 12px;
-  margin-bottom: 12px;
-}
-
-.cert-card p {
-  color: var(--color-muted);
-  font-size: 12px;
-  line-height: 1.7;
-}
-
-/* CONTACT */
 .contact-section {
   padding-bottom: 100px;
 }
@@ -225,9 +173,6 @@
     padding: 75px 0;
   }
 
-  .cert-grid {
-    grid-template-columns: 1fr;
-  }
 
   .contact-box {
     padding: 55px 18px;

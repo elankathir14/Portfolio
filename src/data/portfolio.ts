@@ -103,18 +103,6 @@ const projects: Project[] = [
 export const orderedProjects = [...projects].sort(
   (a, b) => a.displayOrder - b.displayOrder,
 );
-export const certifications = [
-  {
-    title: "Python Foundation",
-    provider: "Infosys",
-    description: "Python programming fundamentals",
-  },
-  {
-    title: "Pega Internship",
-    provider: "Pega",
-    description: "Internship experience and practical learning",
-  },
-];
 export const links = {
   github: "https://github.com/elankathir14",
   linkedin: "https://www.linkedin.com/in/elankathir-k-38bb013b1/",

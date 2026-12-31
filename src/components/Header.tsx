@@ -9,6 +9,7 @@ const items = [
   "Projects",
   "Education",
   "Certifications",
+  "Lab",
   "Contact",
 ];
 export function Header() {
@@ -59,7 +60,7 @@ export function Header() {
           aria-label="Primary"
           className={
             (open ? "flex" : "hidden") +
-            " absolute inset-x-0 top-full max-h-[calc(100dvh-73px)] flex-col overflow-auto border-b border-line bg-canvas px-[5%] py-3 lg:static lg:flex lg:flex-row lg:gap-5 lg:border-0 lg:p-0"
+            " absolute inset-x-0 top-full max-h-[calc(100dvh-73px)] flex-col overflow-auto border-b border-line bg-canvas px-[5%] py-3 lg:static lg:flex lg:flex-row lg:gap-3 xl:gap-5 lg:border-0 lg:p-0"
           }
         >
           {items.map((item) => (
