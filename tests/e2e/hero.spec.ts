@@ -39,7 +39,7 @@ test("reduced motion keeps all skills readable and mobile actions accessible", a
   }
   await page.getByRole("link", { name: "Explore my work" }).click();
   await expect(page.locator("#projects h2")).toBeInViewport();
-  await page.getByRole("link", { name: "Elankathir home" }).click();
+  await page.getByRole("link", { name: /Elankathir K.*home/ }).click();
   await page.getByRole("link", { name: "Get in touch" }).click();
   await expect(page.locator("#contact h2")).toBeInViewport();
 });

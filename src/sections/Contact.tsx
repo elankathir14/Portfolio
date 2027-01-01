@@ -1,32 +1,49 @@
+import { useState } from "react";
 import { links } from "../data/portfolio";
 export function Contact() {
+  const [message, setMessage] = useState("");
+  const address = links.email.slice("mailto:".length);
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(address);
+      setMessage("Email copied.");
+    } catch {
+      setMessage("Select the email address above to copy it.");
+    }
+  }
   return (
     <section className="section contact-section" id="contact">
       <div className="contact-box">
-        <p className="eyebrow">HAVE AN IDEA?</p>
+        <p className="eyebrow">GET IN TOUCH</p>
         <h2>
-          Let's build something <span>great.</span>
+          What are you <span>working on?</span>
         </h2>
         <p>
-          Interested in collaboration, projects, internships or just connecting?
-          My inbox is open.
+          I’m open to internships and collaborations in AI and software
+          development. Tell me about the problem you’re trying to solve.
         </p>
-
-        <a className="btn btn-primary" href={links.email}>
-          Send Me an Email ↗
+        <a className="address" href={links.email}>
+          {address}
         </a>
-
+        <div className="contact-actions">
+          <a className="btn btn-primary" href={links.email}>
+            Email me ↗
+          </a>
+          <button onClick={copy} type="button" className="btn btn-outline">
+            Copy email
+          </button>
+        </div>
+        <div role="status">{message}</div>
         <div className="contact-links">
-          <a href={links.email}>Email</a>
-          <a href={links.linkedin} target="_blank" rel="noreferrer">
-            LinkedIn
-          </a>
-          <a href={links.github} target="_blank" rel="noreferrer">
-            GitHub
-          </a>
-          <a href={links.leetcode} target="_blank" rel="noreferrer">
-            LeetCode
-          </a>
+          {Object.entries({
+            GitHub: links.github,
+            LinkedIn: links.linkedin,
+            LeetCode: links.leetcode,
+          }).map(([name, url]) => (
+            <a key={name} href={url} target="_blank" rel="noreferrer">
+              {name} ↗
+            </a>
+          ))}
         </div>
       </div>
     </section>

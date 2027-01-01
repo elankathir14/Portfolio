@@ -30,16 +30,13 @@ export function Header() {
       }}
     >
       <div className="mx-auto flex h-18 w-[90%] max-w-[1150px] items-center gap-3">
-        <a
-          className="logo mr-auto"
-          href="#home"
-          aria-label="Elankathir home"
-          onClick={close}
-        >
+        <a className="logo mr-auto" href="#home" onClick={close}>
           <Portrait />
+          <span className="sr-only sm:hidden">Elankathir K.</span>
           <span className="hidden sm:inline">
             Elankathir K<b>.</b>
           </span>
+          <span className="sr-only">home</span>
         </a>
         <div className="flex items-center gap-2 lg:order-last lg:ml-auto">
           <Experience />
