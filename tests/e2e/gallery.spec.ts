@@ -42,3 +42,30 @@ test("curiosity lab maps each topic to its project", async ({ page }) => {
     await expect(page.locator(id!)).toHaveCount(1);
   }
 });
+test("gallery advances, pauses and responds to swipes", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 780 });
+  await page.clock.install();
+  await page.goto("/#certifications");
+  await page.getByRole("button", { name: "Play gallery" }).click();
+  await page.clock.runFor(5200);
+  const first = page.locator(".gallery article h3").first();
+  await expect(first).toHaveText(certificates[1].title);
+  await page.getByRole("button", { name: "Pause gallery" }).click();
+  await page.clock.runFor(5200);
+  await expect(first).toHaveText(certificates[1].title);
+  await page.locator(".gallery-window").evaluate((el) => {
+    for (const [type, x] of [
+      ["touchstart", 270],
+      ["touchend", 90],
+    ] as const) {
+      const event = new Event(type, { bubbles: true });
+      Object.defineProperty(
+        event,
+        type === "touchstart" ? "touches" : "changedTouches",
+        { value: [{ clientX: x }] },
+      );
+      el.dispatchEvent(event);
+    }
+  });
+  await expect(first).toHaveText(certificates[2].title);
+});

@@ -14,6 +14,7 @@ export function Certifications() {
   const [zoom, setZoom] = useState(false);
   const section = useRef<HTMLElement>(null);
   const dialog = useRef<HTMLDialogElement>(null);
+  const returnFocus = useRef(false);
   const touch = useRef(0);
   const active = certificates[index];
   useEffect(() => {
@@ -37,10 +38,20 @@ export function Certifications() {
     return () => clearInterval(timer);
   }, [paused, hover, visible]);
   function go(offset: number) {
+    returnFocus.current = !!section.current?.querySelector(
+      ".gallery-window :focus",
+    );
     setPaused(true);
     setIndex((i) => wrap(i + offset));
     setZoom(false);
   }
+  useEffect(() => {
+    if (returnFocus.current && !dialog.current?.open)
+      section.current
+        ?.querySelector<HTMLButtonElement>("article button")
+        ?.focus({ preventScroll: true });
+    returnFocus.current = false;
+  }, [index]);
   function controls() {
     return (
       <>
@@ -71,6 +82,12 @@ export function Certifications() {
       className="section gallery"
       aria-label="Certificate gallery"
       onKeyDown={(event) => {
+        if (
+          zoom &&
+          event.target instanceof HTMLElement &&
+          event.target.matches(".scan")
+        )
+          return;
         if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
           event.preventDefault();
           go(event.key === "ArrowLeft" ? -1 : 1);

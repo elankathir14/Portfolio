@@ -27,6 +27,7 @@ export function Experience() {
 
   function toggle() {
     const music = track.current!;
+    if (!music.src) music.src = "/audio/ambient.mp3";
     if (error) music.load();
     setError(false);
     if (!music.paused) {
@@ -41,6 +42,7 @@ export function Experience() {
   }
   function enter(sound: boolean) {
     if (sound) {
+      if (greeting.current) greeting.current.src = "/audio/welcome.mp3";
       void greeting.current?.play().catch(() => {});
       toggle();
     }
@@ -57,13 +59,12 @@ export function Experience() {
     <>
       <audio
         ref={track}
-        src="/audio/ambient.mp3"
         loop
         preload="none"
         onPlaying={() => setPlaying(true)}
         onPause={() => setPlaying(false)}
       />
-      <audio ref={greeting} src="/audio/welcome.mp3" preload="none" />
+      <audio ref={greeting} preload="none" />
       {intro ? (
         <dialog
           className="intro"
@@ -114,7 +115,13 @@ export function Experience() {
       ) : (
         <button
           type="button"
-          aria-label="Background music"
+          aria-label={
+            error
+              ? "Retry music"
+              : playing
+                ? "Background music — Sound on"
+                : "Background music — Sound off"
+          }
           aria-pressed={playing}
           className="music-toggle"
           title={error ? "Retry music" : playing ? "Mute music" : "Play music"}
