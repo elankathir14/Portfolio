@@ -17,6 +17,8 @@ I'm a **B.Tech Artificial Intelligence & Data Science student** passionate about
 
 ### 📂 Featured Projects
 - AquaTrace AI – Marine Plastic Pollution Tracking System
+- BriefReady AI – Project brief analysis
+- GatePool – Shared campus delivery prototype
 - Vehicle Service Booking System
 - TaskFlow – Task Management Application
 
@@ -41,7 +43,7 @@ With Node.js 22.12+ and npm, run `npm ci` and `npm run dev`. The app uses React,
 npm run lint
 npm test
 npm run build
-npx playwright install chromium
+npx playwright install chromium firefox webkit
 npm run test:e2e
 ```
 
@@ -70,3 +72,19 @@ Run the local checks above after editing content. Profile tests cover project re
 Keep project IDs stable in `src/data/portfolio.ts` because About and Skills link to those anchors. Projects provide a category, stack, case study and GitHub URL. Only add a demo when the public destination has been checked. Label sample or simulated workflows explicitly.
 
 The SVG previews in `src/sections/ProjectPreview.tsx` are custom illustrations. They load locally without contacting the demos. Project tests cover filtering, anchor restoration, keyboard disclosure, motion preferences and link destinations. They do not make requests to third-party hosts.
+
+## Phase 7 gallery and Curiosity Lab
+
+The gallery follows the array in `src/data/certificates.ts`. Keep each record's ID paired with its WebP file under `public/certificates`. The viewer supports arrow keys, zoom, and Escape. Reduced motion starts the gallery paused. Curiosity Lab ties each question to a project ID and offers a compact list on mobile.
+
+## Phase 8 search and contact
+
+The canonical URL, structured profile, social metadata, robots file and sitemap use the same production domain. Update them together if the domain changes. The share image is `public/portfolio.jpg`. The copy button keeps the email address selectable when clipboard access fails.
+
+## Phase 9 browser checks
+
+Playwright runs on Chromium, Firefox and WebKit by default. Install the platform dependencies for the browsers on the test machine. Use `npm run test:e2e -- --project=chromium` for a quick check after building. The gallery tests exercise the 13 images, zoom, keyboard navigation, automatic rotation, pause and simulated swipe events.
+
+## Phase 10 release
+
+Run the local checks above from a clean install. Then run `node scripts/verify-release.mjs` to check the built HTML and linked files. Review the Vercel preview statuses on the pull request. Merge the tested revision into main only after production approval. Confirm both Vercel integrations report success on the merge commit. Run `node scripts/verify-release.mjs --live` against the public domain and check the intro and certificate viewer. For rollback, use the previous successful production deployment and review a revert of the release pull request.
