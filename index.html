@@ -1,45 +1,38 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- Basic SEO -->
-    <script>
-      try {
-        const mode = localStorage.getItem("portfolio-theme");
-        if (mode === "dark" || mode === "light")
-          document.documentElement.dataset.theme = mode;
-      } catch {
-        /* System colours still work when storage is unavailable. */
-      }
-    </script>
-    <title>Elankathir K | AI &amp; Data Science Student</title>
+    <title>Elankathir K | AI &amp; Data Science Student &amp; Full Stack Developer</title>
     <meta
       name="description"
-      content="Explore my AI and software projects, from tracking marine plastic with AquaTrace AI to turning client requests into clear briefs with BriefReady."
+      content="Interactive 3D developer portfolio of Elankathir K — AI &amp; Data Science student at VSB Engineering College, Karur (2025–2029). Explore AquaTrace AI, BriefReady, GatePool, Vehicle Service Booking System, and Twiggy AI Agent."
     />
     <meta name="author" content="Elankathir K" />
-    <meta
-      name="theme-color"
-      content="#030814"
-      media="(prefers-color-scheme: dark)"
-    />
-    <meta
-      name="theme-color"
-      content="#f8fafc"
-      media="(prefers-color-scheme: light)"
-    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#040711" />
+
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href="https://elankathir-portfolio.vercel.app/" />
+
+    <!-- Editorial & Display Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@500;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Open Graph -->
     <meta property="og:type" content="profile" />
     <meta
       property="og:title"
-      content="Elankathir K | AI &amp; Data Science Student"
+      content="Elankathir K | AI &amp; Data Science Student &amp; Full Stack Developer"
     />
     <meta
       property="og:description"
-      content="Explore my AI and software projects, from tracking marine plastic with AquaTrace AI to turning client requests into clear briefs with BriefReady."
+      content="Explore AI/ML and full-stack software projects by Elankathir K — AquaTrace AI, BriefReady, GatePool, Vehicle Service Booking System, and Twiggy AI Agent."
     />
     <meta
       property="og:url"
@@ -55,14 +48,16 @@
       property="og:image:alt"
       content="Elankathir K, AI and Data Science student, beside an illustrated ocean wave"
     />
+
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Elankathir K | AI &amp; Data Science Student"
+      content="Elankathir K | AI &amp; Data Science Student &amp; Full Stack Developer"
     />
     <meta
       name="twitter:description"
-      content="Explore my AI and software projects, from tracking marine plastic with AquaTrace AI to turning client requests into clear briefs with BriefReady."
+      content="Interactive 3D portfolio featuring AquaTrace AI, BriefReady, GatePool, Vehicle Service Booking System, and Twiggy AI Agent."
     />
     <meta
       name="twitter:image"
@@ -72,6 +67,8 @@
       name="twitter:image:alt"
       content="Elankathir K and an illustrated ocean wave"
     />
+
+    <!-- Structured Person Data -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -81,8 +78,9 @@
           "@id": "https://elankathir-portfolio.vercel.app/#person",
           "name": "Elankathir K",
           "url": "https://elankathir-portfolio.vercel.app/",
-          "description": "Artificial Intelligence and Data Science student at VSB Engineering College and software developer.",
-          "jobTitle": "AI and Data Science Student",
+          "image": "https://elankathir-portfolio.vercel.app/portfolio.jpg",
+          "description": "AI & Data Science Student, Full Stack Developer, and AI/ML Enthusiast at VSB Engineering College, Karur.",
+          "jobTitle": "AI & Data Science Student & Full Stack Developer",
           "sameAs": [
             "https://www.linkedin.com/in/elankathir-k-38bb013b1/",
             "https://github.com/elankathir14",
@@ -90,33 +88,46 @@
           ],
           "affiliation": {
             "@type": "CollegeOrUniversity",
-            "name": "VSB Engineering College"
+            "name": "VSB Engineering College, Karur"
           },
           "knowsAbout": [
-            "Computer vision",
-            "Machine learning",
-            "Software development",
-            "Data science"
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Computer Vision",
+            "Python",
+            "React",
+            "TypeScript",
+            "Full Stack Web Development",
+            "FastAPI",
+            "PostgreSQL"
           ]
         },
         "url": "https://elankathir-portfolio.vercel.app/",
-        "name": "Elankathir K | Portfolio",
+        "name": "Elankathir K | 3D Developer Portfolio",
         "inLanguage": "en",
-        "description": "Explore my AI and software projects, from tracking marine plastic with AquaTrace AI to turning client requests into clear briefs with BriefReady."
+        "description": "Interactive 3D developer portfolio of Elankathir K — AI & Data Science student at VSB Engineering College, Karur."
       }
     </script>
   </head>
   <body>
     <noscript>
-      <h1>Elankathir K</h1>
-      <p>AI and Data Science student at VSB Engineering College, Karur.</p>
-      <p>
-        Explore my AI and software projects, from tracking marine plastic with
-        AquaTrace AI to turning client requests into clear briefs with
-        BriefReady.
-      </p>
-      <a href="https://github.com/elankathir14">Projects on GitHub</a>
-      <a href="mailto:elankathir142008@gmail.com">Email me</a>
+      <div style="padding:2rem;font-family:system-ui,sans-serif;background:#040711;color:#f4f1ec;">
+        <h1>Elankathir K</h1>
+        <p>AI &amp; Data Science Student | Full Stack Developer | AI/ML Enthusiast</p>
+        <p>B.Tech Artificial Intelligence and Data Science at VSB Engineering College, Karur (2025–2029).</p>
+        <ul>
+          <li><a href="https://github.com/elankathir14/Plastic_pollution_TrackingSystem">AquaTrace AI</a></li>
+          <li><a href="https://github.com/elankathir14/BriefReady">BriefReady</a></li>
+          <li><a href="https://github.com/elankathir14/swiggy-gatepool">GatePool</a></li>
+          <li><a href="https://github.com/elankathir14/Vehicle-Service-Booking-System">Vehicle Service Booking System</a></li>
+          <li><a href="https://github.com/elankathir14/twiggy-ai-agent">Twiggy AI Agent</a></li>
+        </ul>
+        <p>
+          <a href="https://github.com/elankathir14">GitHub</a> ·
+          <a href="https://www.linkedin.com/in/elankathir-k-38bb013b1/">LinkedIn</a> ·
+          <a href="mailto:elankathir142008@gmail.com">Email</a>
+        </p>
+      </div>
     </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
