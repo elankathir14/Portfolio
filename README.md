@@ -1,90 +1,199 @@
-# Elankathir K – Portfolio
+# Elankathir K — Immersive 3D Portfolio
 
-Welcome to my personal portfolio! 🚀
+<p align="center">
+  <strong>Building intelligent solutions through code, creativity, and innovation.</strong>
+</p>
 
-I'm a **B.Tech Artificial Intelligence & Data Science student** passionate about building innovative web applications and AI-powered solutions.
+<p align="center">
+  A cinematic, interactive 3D developer portfolio showcasing my projects, technical skills, and journey in Artificial Intelligence, Data Science, and Full Stack Development.
+</p>
 
-### 🌐 Live Portfolio
-[Visit My Portfolio](https://elankathir-portfolio.vercel.app/)
-
-### 🛠️ Technologies
-- React.js
-- TypeScript
-- HTML & CSS
-- JavaScript
-- Tailwind CSS
-- Git & GitHub
-
-### 📂 Featured Projects
-- AquaTrace AI – Marine Plastic Pollution Tracking System
-- BriefReady AI – Project brief analysis
-- GatePool – Shared campus delivery prototype
-- Vehicle Service Booking System
-- TaskFlow – Task Management Application
-
-### 📫 Connect With Me
-- [LinkedIn](https://linkedin.com/in/elankathir-k-38bb013b1/)
-- [GitHub](https://github.com/elankathir14)
-- [LeetCode](https://leetcode.com/u/Elankathir14/)
+<p align="center">
+  <a href="https://github.com/elankathir14/Portfolio">Repository</a> •
+  <a href="https://github.com/elankathir14">GitHub Profile</a> •
+  <a href="#featured-projects">Featured Projects</a> •
+  <a href="#getting-started">Getting Started</a>
+</p>
 
 ---
 
-⭐ Thanks for visiting my portfolio repository!
+## Overview
 
-## Portfolio V2 development
+Welcome to my personal portfolio — an immersive digital experience designed to go beyond traditional portfolio websites.
 
-Use the `portfolio-v2` branch. See the [original visual baseline](docs/phase-1/README.md) for comparison.
+This project combines modern frontend engineering, interactive 3D graphics, and thoughtful motion design to present my work in a visually engaging and accessible way.
 
-With Node.js 22.12+ and npm, run `npm ci` and `npm run dev`. The app uses React, TypeScript, Vite and Tailwind CSS. Edit portfolio data in `src/data/portfolio.ts`, sections in `src/sections` and navigation in `src/components`. Theme tokens live in `src/index.css`. The initial theme is applied in `index.html` before React loads.
+Built with React, TypeScript, Three.js, and modern web technologies, the portfolio reflects my passion for building practical, innovative, and user-focused software.
 
-### Local checks
+## Features
 
-```sh
-npm run lint
-npm test
-npm run build
-npx playwright install chromium firefox webkit
-npm run test:e2e
+- Immersive 3D hero experience
+- Interactive WebGL graphics and animations
+- Smooth scrolling and scroll-triggered transitions
+- Responsive navigation and layouts
+- Interactive project showcase
+- Skills and technology visualization
+- Education and experience timeline
+- Professional contact section
+- Accessibility and reduced-motion support
+- Performance-focused rendering and asset loading
+- Search engine optimization
+
+## Tech Stack
+
+| Category | Technologies |
+| --- | --- |
+| Frontend | React, TypeScript, Vite |
+| Styling | Tailwind CSS |
+| 3D Graphics | Three.js, React Three Fiber, Drei |
+| Animation | GSAP, ScrollTrigger |
+| Smooth Scrolling | Lenis |
+| Icons | Lucide React |
+| Version Control | Git, GitHub |
+| Deployment | Vercel |
+
+## Featured Projects
+
+### AquaTrace AI — Marine Plastic Intelligence
+
+An AI-powered environmental intelligence platform designed to support marine plastic detection, pollution hotspot analysis, drift prediction, and cleanup planning.
+
+**Technologies:** Python, FastAPI, React, YOLOv8, OpenCV, SQLite, Leaflet
+
+[View Repository](https://github.com/elankathir14/Plastic_pollution_TrackingSystem)
+
+### BriefReady — AI-Powered Project Brief Assistant
+
+An intelligent application that transforms unstructured client requests into actionable project briefs, identifying confirmed requirements, missing information, deliverables, and clarification questions.
+
+**Technologies:** React, TypeScript, FastAPI, Python, Gemini AI
+
+[View Repository](https://github.com/elankathir14/BriefReady)
+
+### GatePool — Student Group Ordering Platform
+
+A collaborative food-ordering concept designed to help students coordinate shared orders and simplify group pickup workflows.
+
+**Technologies:** JavaScript, Vite, Node.js, SQLite
+
+[View Live Project](https://swiggy-gatepool.onrender.com/)
+
+[View Repository](https://github.com/elankathir14/swiggy-gatepool)
+
+### Vehicle Service Booking System
+
+A full-stack application for managing vehicle service appointments, customer bookings, and administrative workflows.
+
+**Technologies:** Python, Flask, SQL, Relational Databases
+
+[View Repository](https://github.com/elankathir14/Vehicle-Service-Booking-System)
+
+### Twiggy AI Agent
+
+An AI-powered commerce application exploring intelligent restaurant and food discovery through agent-assisted workflows.
+
+**Technologies:** TypeScript, Node.js, Prisma, PostgreSQL, AI Integration
+
+[View Repository](https://github.com/elankathir14/twiggy-ai-agent)
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (compatible LTS version)
+- npm
+- Git
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/elankathir14/Portfolio.git
+cd Portfolio
 ```
 
-The build runs TypeScript checks first. Browser tests serve the current build on port 4192. Set `CHROMIUM_PATH` to use an existing Chromium executable.
+Install dependencies:
 
-## Phase 3 intro
+```bash
+npm install
+```
 
-The first visit in a tab opens a native dialog. Choose Enter with sound for a spoken greeting and looping ambient track, or Skip intro (Escape) for silence. Music can be paused and resumed on the page. Reloads in the same session and direct section links bypass the intro. Open the root URL in a fresh private window to replay it.
+Start the development server:
 
-The 3D ribbon uses perspective projection on a 2D canvas. Reduced motion renders a still frame. Audio files in `public/audio` are compressed exports of an original instrumental and synthetic English greeting generated with Sound. Neither file needs an external service at runtime.
+```bash
+npm run dev
+```
 
-## Phase 4 hero
+Open the local URL printed by Vite in your terminal.
 
-The circular EK mark in the header reserves space for a portrait. To replace it, add a square photo at `public/portrait.webp` and set `portraitUrl` in `src/components/Portrait.tsx` to `"/portrait.webp"`. The initials remain available if the file fails to load.
+### Production Build
 
-The AquaTrace illustration is a stylized wave, not measured pollution data. Pointer movement tilts the SVG. The skills strip pauses on hover or by button. With reduced motion enabled, all skills appear as a static list and the hero and section transitions are disabled.
+```bash
+npm run build
+```
 
-## Phase 5 profile
+Preview the production build:
 
-Edit degree details, timeline entries and skill groups in `src/data/profile.ts`. The stats use the featured project count and count each skill name once across groups. Project references use the stable IDs in `src/data/portfolio.ts`. The About illustration is a conceptual hotspot map.
+```bash
+npm run preview
+```
 
-Run the local checks above after editing content. Profile tests cover project references, keyboard interaction, mobile timeline navigation, and the counters with motion enabled and disabled.
+Note: These commands assume the application uses standard Vite scripts. Confirm them in package.json.
 
-## Phase 6 project showcase
+## Architecture
 
-Keep project IDs stable in `src/data/portfolio.ts` because About and Skills link to those anchors. Projects provide a category, stack, case study and GitHub URL. Only add a demo when the public destination has been checked. Label sample or simulated workflows explicitly.
+The portfolio is designed around a modular frontend architecture with clear separation between UI components, 3D experiences, animation logic, and content.
 
-The SVG previews in `src/sections/ProjectPreview.tsx` are custom illustrations. They load locally without contacting the demos. Project tests cover filtering, anchor restoration, keyboard disclosure, motion preferences and link destinations. They do not make requests to third-party hosts.
+Key architectural principles:
 
-## Phase 7 gallery and Curiosity Lab
+- Reusable and maintainable React components
+- Strong typing with TypeScript
+- Separation of concerns
+- Centralized design tokens and content data
+- Optimized 3D rendering
+- Responsive and accessible interactions
+- Clean and extensible code organization
 
-The gallery follows the array in `src/data/certificates.ts`. Keep each record's ID paired with its WebP file under `public/certificates`. The viewer supports arrow keys, zoom, and Escape. Reduced motion starts the gallery paused. Curiosity Lab ties each question to a project ID and offers a compact list on mobile.
+## Performance and Accessibility
 
-## Phase 8 search and contact
+The project aims to provide an immersive experience without sacrificing usability.
 
-The canonical URL, structured profile, social metadata, robots file and sitemap use the same production domain. Update them together if the domain changes. The share image is `public/portfolio.jpg`. The copy button keeps the email address selectable when clipboard access fails.
+Key considerations include lazy-loading 3D scenes, optimized assets, reduced-motion support, keyboard accessibility, semantic HTML, and graceful fallbacks for devices with limited graphics capabilities.
 
-## Phase 9 browser checks
+## Deployment
 
-Playwright runs on Chromium, Firefox and WebKit by default. Install the platform dependencies for the browsers on the test machine. Use `npm run test:e2e -- --project=chromium` for a quick check after building. The gallery tests exercise the 13 images, zoom, keyboard navigation, automatic rotation, pause and simulated swipe events.
+The portfolio is designed for deployment on Vercel.
 
-## Phase 10 release
+For a Vite-based deployment, typical settings are:
 
-Run the local checks above from a clean install. Then run `node scripts/verify-release.mjs` to check the built HTML and linked files. Review the Vercel preview statuses on the pull request. Merge the tested revision into main only after production approval. Confirm both Vercel integrations report success on the merge commit. Run `node scripts/verify-release.mjs --live` against the public domain and check the intro and certificate viewer. For rollback, use the previous successful production deployment and review a revert of the release pull request.
+| Setting | Value |
+| --- | --- |
+| Framework | Vite |
+| Build Command | npm run build |
+| Output Directory | dist |
+
+Verify these settings against the final project configuration.
+
+## About Me
+
+I'm **Elankathir K**, a B.Tech Artificial Intelligence and Data Science student at VSB Engineering College, Karur.
+
+My interests include Artificial Intelligence, Machine Learning, Full Stack Development, intelligent automation, and building software that addresses real-world challenges.
+
+I enjoy turning ideas into functional products, exploring emerging technologies, and continuously improving my engineering skills.
+
+## Connect
+
+- **GitHub:** https://github.com/elankathir14
+- **Portfolio Repository:** https://github.com/elankathir14/Portfolio
+
+
+
+<p align="center">
+  Designed and developed by <strong>Elankathir K</strong>
+</p>
+
+<p align="center">
+  <em>Code. Create. Innovate.</em>
+</p>
